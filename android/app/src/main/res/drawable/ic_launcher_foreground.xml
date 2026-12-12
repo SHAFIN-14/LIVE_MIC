@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle outer audio wave rings -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,50a20,20 0,0 0,40 0"
+        android:strokeWidth="3.5"
+        android:strokeColor="#22D3EE"
+        android:strokeLineCap="round" />
+    <!-- Microphone capsule -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M54,28c-4.4,0 -8,3.6 -8,8v14c0,4.4 3.6,8 8,8s8,-3.6 8,-8V36C62,31.6 58.4,28 54,28z" />
+    <!-- Capsule accent highlight -->
+    <path
+        android:fillColor="#A5F3FC"
+        android:pathData="M51,33c-1.1,0 -2,0.9 -2,2v12c0,1.1 0.9,2 2,2s2,-0.9 2,-2V35C53,33.9 52.1,33 51,33z" />
+    <!-- Stand stem & base -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M52.2,69.5h3.6v8.5h-3.6z" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M43,76.5h22c1.1,0 2,0.9 2,2v0.5c0,1.1 -0.9,2 -2,2H43c-1.1,0 -2,-0.9 -2,-2v-0.5C41,77.4 41.9,76.5 43,76.5z" />
+</vector>
